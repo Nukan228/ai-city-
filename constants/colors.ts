@@ -1,0 +1,60 @@
+export const COLORS = {
+  primary: '#3366CC',
+  primaryLight: '#5588EE',
+  primaryDark: '#224488',
+  secondary: '#FF9933',
+  secondaryLight: '#FFBB66',
+  secondaryDark: '#CC7722',
+  accent: '#66CC99',
+  accentLight: '#88EEAA',
+  accentDark: '#44AA77',
+  success: '#4CAF50',
+  warning: '#FFC107',
+  danger: '#F44336',
+  info: '#2196F3',
+  white: '#FFFFFF',
+  black: '#000000',
+  gray: '#9E9E9E',
+  lightGray: '#E0E0E0',
+  darkGray: '#616161',
+  background: '#F5F7FA',
+  card: '#FFFFFF',
+  text: '#333333',
+  border: '#E0E0E0',
+  notification: '#FF9933',
+  shadow: 'rgba(0, 0, 0, 0.1)',
+};
+
+export const ISSUE_TYPES = [
+  { id: 'road_pothole', label: 'Road Pothole', icon: 'road' },
+  { id: 'traffic_light', label: 'Traffic Light Issue', icon: 'traffic-lights' },
+  { id: 'street_light', label: 'Street Light Issue', icon: 'lamp' },
+  { id: 'garbage', label: 'Garbage Collection', icon: 'trash-2' },
+  { id: 'water_leak', label: 'Water Leak', icon: 'droplets' },
+  { id: 'sewage', label: 'Sewage Problem', icon: 'pipe' },
+  { id: 'illegal_dumping', label: 'Illegal Dumping', icon: 'dumpster' },
+  { id: 'snow_ice', label: 'Snow/Ice Removal', icon: 'snowflake' },
+  { id: 'graffiti', label: 'Graffiti', icon: 'spray-can' },
+  { id: 'noise', label: 'Noise Complaint', icon: 'volume-x' },
+  { id: 'animal_control', label: 'Animal Control', icon: 'paw' },
+  { id: 'other', label: 'Other Issue', icon: 'more-horizontal' },
+];
+
+export const DEPARTMENTS = [
+  { id: 'roads', name: 'Roads Department' },
+  { id: 'traffic', name: 'Traffic Management' },
+  { id: 'lighting', name: 'Street Lighting' },
+  { id: 'sanitation', name: 'Sanitation Department' },
+  { id: 'water', name: 'Water Department' },
+  { id: 'parks', name: 'Parks & Recreation' },
+  { id: 'police', name: 'Police Department' },
+  { id: 'animal', name: 'Animal Control' },
+  { id: 'general', name: 'General Services' },
+];
+
+export const URGENCY_LEVELS = [
+  { id: 'immediate', label: 'Immediate (< 4 hours)', color: COLORS.danger },
+  { id: '24h', label: 'Urgent (24 hours)', color: COLORS.warning },
+  { id: '72h', label: 'High (72 hours)', color: COLORS.info },
+  { id: 'routine', label: 'Routine (7+ days)', color: COLORS.success },
+];
